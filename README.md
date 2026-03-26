@@ -16,6 +16,8 @@ dart run lib/pizzas_napoli.dart
 dart test
 ```
 
+![Pizzas Napoli](assets/pizza.png)
+
 --
 
 !["Logotype Shrp"](https://sherpa.one/images/sherpa-logotype.png)
