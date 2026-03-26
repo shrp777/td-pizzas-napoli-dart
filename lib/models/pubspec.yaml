@@ -1,0 +1,6 @@
+name: pizzas_napoli
+description: O'Munaciello - Pizza ordering application domain model.
+version: 1.0.0
+
+environment:
+  sdk: ^3.0.0
